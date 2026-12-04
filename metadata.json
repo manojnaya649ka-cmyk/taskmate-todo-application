@@ -1,0 +1,6 @@
+{
+  "name": "TaskMate – Smart To-Do List",
+  "description": "A clean, responsive task management dashboard built with HTML, CSS, Vanilla JavaScript, and browser LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
